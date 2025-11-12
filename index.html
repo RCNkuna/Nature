@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nature</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Nature is Beautiful</h1>
+        <nav>
+            <a href="#definition">Definition</a>
+            <a href="#components">Components</a>
+            <a href="#importance">Importance</a>
+            <a href="#interaction">Human Interaction</a>
+            <a href="#attractions">Attractions</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="definition">
+            <h2>Definition of Nature</h2>
+            <p>Nature refers to the physical world and all its phenomena, including plants, animals, landscapes, weather, and
+            geological processes. It encompasses everything that is not created by humans, highlighting the distinction between the natural and the artificial.</p>
+        </section>
+
+        <section id="components">
+            <h2>Components of Nature</h2>
+            <p><strong>Living Organisms:</strong> All life forms from tiny microorganisms to large mammals, including humans.</p>
+            <p><strong>Natural Elements:</strong> Water, air, sunlight, and soil are essential for sustaining ecosystems and life.</p>
+            <p><strong>Natural Phenomena:</strong> Events like rain, earthquakes, and plant growth, which occur without human involvement.</p>
+        </section>
+
+        <section id="importance">
+            <h2>Importance of Nature</h2>
+            <p>Nature is essential for human survival. It provides clean air, food, water, and mental well-being. Ecosystems support life on Earth, and conservation is crucial for the future.</p>
+        </section>
+
+        <section id="interaction">
+            <h2>Human Interaction with Nature</h2>
+            <p>Human actions like deforestation and pollution can damage nature. Sustainable living helps maintain balance between our needs and the planet’s health.</p>
+        </section>
+
+        <section>
+            <h2>Conclusion</h2>
+            <p>Nature sustains life and offers beauty and peace. Preserving it through simple actions like recycling, conserving water, and planting trees helps protect our shared home.</p>
+        </section>
+
+        <section>
+            <h3>Images of Nature</h3>
+            <div class="gallery">
+                <img src="images/pic1.jpg" height="200" alt="Nature Image 1">
+                <img src="images/pic2.jpg" height="200" alt="Nature Image 2">
+                <img src="images/pic3.jpg" height="200" alt="Nature Image 3">
+                <img src="images/pic4.jpg" height="200" alt="Nature Image 4">
+                <img src="images/pic5.jpg" height="200" alt="Nature Image 5">
+            </div>
+        </section>
+
+        <section>
+            <h3>Useful Links</h3>
+            <a href="http://www.nature.com">Nature.com</a>
+            <a href="https://en.wikipedia.org/wiki/Nature">Wikipedia on Nature</a>
+            <a href="https://www.youtube.com/@wildnatureus2024" target="_blank">Our YouTube Channel</a>
+        </section>
+
+        <section id="attractions">
+            <h3>Natural Attraction Sites in Each Province</h3>
+
+            <details>
+                <summary>Gauteng</summary>
+                <ul>
+                    <li>Magaliesberg Mountains</li>
+                    <li>Walter Sisulu Botanical Gardens</li>
+                </ul>
+            </details>
+
+            <details>
+                <summary>Western Cape</summary>
+                <ul>
+                    <li>Table Mountain National Park</li>
+                    <li>Boulders Beach</li>
+                    <li>Cape Point</li>
+                    <li>Cango Caves</li>
+                    <li>West Coast National Park</li>
+                    <li>Robberg Nature Reserve</li>
+                    <li>Kirstenbosch Botanical Gardens</li>
+                </ul>
+            </details>
+
+            <details>
+                <summary>Eastern Cape</summary>
+                <ul>
+                    <li>Addo Elephant National Park</li>
+                    <li>Tsitsikamma National Park</li>
+                    <li>Hole in the Wall (Wild Coast)</li>
+                    <li>Baviaanskloof Wilderness Area</li>
+                </ul>
+            </details>
+
+            <details>
+                <summary>KwaZulu-Natal</summary>
+                <ul>
+                    <li>iSimangaliso Wetland Park</li>
+                    <li>Hluhluwe-iMfolozi Park</li>
+                    <li>Drakensberg Mountains</li>
+                    <li>Sodwana Bay</li>
+                    <li>Oribi Gorge</li>
+                </ul>
+            </details>
+
+            <details>
+                <summary>Mpumalanga</summary>
+                <ul>
+                    <li>Kruger National Park (partly)</li>
+                    <li>Blyde River Canyon</li>
+                    <li>God’s Window</li>
+                    <li>Bourke’s Luck Potholes</li>
+                    <li>Mac-Mac Falls</li>
+                </ul>
+            </details>
+
+            <details>
+                <summary>Limpopo</summary>
+                <ul>
+                    <li>Kruger National Park (partly)</li>
+                    <li>Mapungubwe National Park</li>
+                    <li>Waterberg Biosphere</li>
+                    <li>Magoebaskloof</li>
+                </ul>
+            </details>
+
+            <details>
+                <summary>Free State</summary>
+                <ul>
+                    <li>Golden Gate Highlands National Park</li>
+                    <li>Gariep Dam Nature Reserve</li>
+                </ul>
+            </details>
+
+            <details>
+                <summary>Northern Cape</summary>
+                <ul>
+                    <li>Augrabies Falls National Park</li>
+                    <li>Richtersveld Transfrontier Park</li>
+                    <li>Namaqualand Flower Route</li>
+                </ul>
+            </details>
+
+            <details>
+                <summary>North West</summary>
+                <ul>
+                    <li>Pilanesberg National Park</li>
+                    <li>Madikwe Game Reserve</li>
+                    <li>Magaliesberg Mountains (extends here too)</li>
+                </ul>
+            </details>
+        </section>
+    </main>
+    <script>
+
+    const sections = document.querySelectorAll('section');
+
+    function revealOnScroll() {
+        sections.forEach(section => {
+            const top = section.getBoundingClientRect().top;
+            const windowHeight = window.innerHeight;
+
+            if (top < windowHeight - 100) {
+                section.classList.add('visible');
+            }
+        });
+    }
+
+    window.addEventListener('scroll', revealOnScroll);
+    window.addEventListener('load', revealOnScroll);
+</script>
+
+    <footer>
+        <p>Created by Refilwe Nkuna © 2025</p>
+    </footer>
+</body>
+</html>
